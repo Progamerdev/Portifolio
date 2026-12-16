@@ -34,7 +34,7 @@ export default function JurosCompostos() {
       <span className="tag">TypeScript</span>
       <p>Mostra quanto um valor rende com aportes mensais ao longo do tempo.</p>
       <p className="aprendizado">
-        <b>O que dá pra aprender aqui:</b> juros compostos com aportes mensais, uso de laços (for) para simular
+        <b>O que eu aprendi nesse projeto:</b> juros compostos com aportes mensais, uso de laços (for) para simular
         meses, separação entre dado digitado e resultado calculado.
       </p>
       <label htmlFor="inicial">Valor inicial (R$)</label>
