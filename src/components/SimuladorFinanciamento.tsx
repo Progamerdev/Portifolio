@@ -31,6 +31,10 @@ export default function SimuladorFinanciamento() {
       <span className="tag">React</span>
       <span className="tag">TypeScript</span>
       <p>Calcula a parcela de um financiamento pela tabela Price.</p>
+      <p className="aprendizado">
+        <b>O que dá pra aprender aqui:</b> matemática financeira aplicada (tabela Price), formulários controlados
+        em React, formatação de moeda com toLocaleString e tratamento de valores inválidos.
+      </p>
       <label htmlFor="valor">Valor do veículo (R$)</label>
       <input id="valor" type="number" value={valor} onChange={(e) => setValor(Number(e.target.value))} />
       <label htmlFor="entrada">Entrada (R$)</label>
