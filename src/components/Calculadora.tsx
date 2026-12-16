@@ -81,7 +81,7 @@ export default function Calculadora() {
       <span className="tag">TypeScript</span>
       <p>Calculadora com as quatro operações, feita sem usar eval.</p>
       <p className="aprendizado">
-        <b>O que dá pra aprender aqui:</b> lógica de máquina de estados (número, operador, resultado), tipos
+        <b>O que eu aprendi nesse projeto:</b> lógica de máquina de estados (número, operador, resultado), tipos
         literais e switch no TypeScript, e por que evitar eval por segurança.
       </p>
       <div className="calc">
