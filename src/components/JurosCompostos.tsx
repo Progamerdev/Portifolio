@@ -41,7 +41,10 @@ export default function JurosCompostos() {
       <input id="taxa" type="number" step="0.01" value={taxa} onChange={(e) => setTaxa(Number(e.target.value))} />
       <label htmlFor="periodo">Período (meses)</label>
       <input id="periodo" type="number" value={periodo} onChange={(e) => setPeriodo(Number(e.target.value))} />
-      <button onClick={calcular}>Calcular</button>
+      <div className="acoes">
+        <button onClick={calcular}>Calcular</button>
+        <a className="btn-codigo" href="https://github.com/Progamerdev/Portifolio-/blob/main/src/components/JurosCompostos.tsx" target="_blank" rel="noreferrer">Ver código</a>
+      </div>
       <div className="resultado">
         {erro && <span className="alerta">{erro}</span>}
         {calculo && (
