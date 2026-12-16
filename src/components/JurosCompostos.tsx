@@ -33,6 +33,10 @@ export default function JurosCompostos() {
       <span className="tag">React</span>
       <span className="tag">TypeScript</span>
       <p>Mostra quanto um valor rende com aportes mensais ao longo do tempo.</p>
+      <p className="aprendizado">
+        <b>O que dá pra aprender aqui:</b> juros compostos com aportes mensais, uso de laços (for) para simular
+        meses, separação entre dado digitado e resultado calculado.
+      </p>
       <label htmlFor="inicial">Valor inicial (R$)</label>
       <input id="inicial" type="number" value={inicial} onChange={(e) => setInicial(Number(e.target.value))} />
       <label htmlFor="aporte">Aporte mensal (R$)</label>
