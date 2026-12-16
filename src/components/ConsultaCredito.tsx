@@ -37,7 +37,7 @@ export default function ConsultaCredito() {
       <span className="tag">TypeScript</span>
       <p>Protótipo de consulta de score, inspirado no sistema VerifiCar que estou desenvolvendo.</p>
       <p className="aprendizado">
-        <b>O que dá pra aprender aqui:</b> estado com useState, tipagem de dados com TypeScript, validação de
+        <b>O que eu aprendi nesse projeto:</b> estado com useState, tipagem de dados com TypeScript, validação de
         formulário e como exibir resultado condicional na tela.
       </p>
       <div className="aviso">
