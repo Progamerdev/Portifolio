@@ -150,8 +150,8 @@ export default function App() {
         </p>
         <div className="hero-botoes">
           <a className="btn btn-principal" href="#projetos">Ver projetos</a>
-          <a className="btn" href="https://www.linkedin.com/in/guiima" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a className="btn" href="https://github.com/progamerdev" target="_blank" rel="noreferrer">GitHub</a>
+          <a className="btn" href="https://www.linkedin.com/in/SEU-PERFIL" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a className="btn" href="https://github.com/SEU-USUARIO" target="_blank" rel="noreferrer">GitHub</a>
         </div>
         <div className="rolar">
           <span>role para baixo</span>
@@ -176,9 +176,32 @@ export default function App() {
           </Reveal>
         </section>
 
+        <section id="trajetoria">
+          <Reveal>
+            <h2><span className="num">02</span> Trajetória</h2>
+          </Reveal>
+          <div className="linha-tempo">
+            {[
+              { quando: 'Out 2025', titulo: 'Início na programação', texto: 'Comecei a estudar e a construir projetos na prática.' },
+              { quando: 'Em andamento', titulo: 'VerifiCar', texto: 'Plataforma de consulta veicular para consultorias, com login, créditos e PDF.' },
+              { quando: '2027', titulo: 'Início em ADS na Estácio', texto: 'Começo da graduação em Análise e Desenvolvimento de Sistemas.' },
+              { quando: '2028 (previsão)', titulo: 'Formatura em ADS', texto: 'Conclusão do curso, com experiência prática acumulada.' },
+            ].map((item, i) => (
+              <Reveal key={item.titulo} delay={i * 120}>
+                <div className="marco">
+                  <span className="ponto" />
+                  <span className="quando">{item.quando}</span>
+                  <h3>{item.titulo}</h3>
+                  <p>{item.texto}</p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </section>
+
         <section id="stack">
           <Reveal>
-            <h2><span className="num">02</span> Stack</h2>
+            <h2><span className="num">03</span> Stack</h2>
           </Reveal>
           <Reveal delay={120}>
             <div className="chips">
@@ -195,7 +218,7 @@ export default function App() {
 
         <section id="projetos">
           <Reveal>
-            <h2><span className="num">03</span> Projetos</h2>
+            <h2><span className="num">04</span> Projetos</h2>
           </Reveal>
           <Reveal delay={100}><ConsultaCredito /></Reveal>
           <Reveal delay={100}><SimuladorFinanciamento /></Reveal>
@@ -214,18 +237,19 @@ export default function App() {
         </section>
         <section id="contato">
           <Reveal>
-            <h2><span className="num">04</span> Contato</h2>
+            <h2><span className="num">05</span> Contato</h2>
           </Reveal>
           <Reveal delay={120}>
             <div className="card vidro contato">
               <p>Vamos conversar? Me chame por e-mail ou pelas redes.</p>
-              <a className="btn btn-principal" href="mailto:lucaguimaraepf@gmail.com">
-                Lucaguimaraepf@gmail.com
+              <a className="btn btn-principal" href="mailto:LucaGuimaraePF@gmail.com">
+                LucaGuimaraePF@gmail.com
               </a>
               <div className="contato-links">
                 <a className="btn" href="https://wa.me/5532991358702" target="_blank" rel="noreferrer">WhatsApp</a>
-                <a className="btn" href="https://www.linkedin.com/in/guiima" target="_blank" rel="noreferrer">LinkedIn</a>
-                <a className="btn" href="https://github.com/progamerdev" target="_blank" rel="noreferrer">GitHub</a>
+                <a className="btn" href="tel:+5532991358702">(32) 99135-8702</a>
+                <a className="btn" href="https://www.linkedin.com/in/SEU-PERFIL" target="_blank" rel="noreferrer">LinkedIn</a>
+                <a className="btn" href="https://github.com/SEU-USUARIO" target="_blank" rel="noreferrer">GitHub</a>
               </div>
             </div>
           </Reveal>
