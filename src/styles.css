@@ -185,6 +185,21 @@ button:active { transform: scale(0.97) }
 
 footer { text-align: center; padding: 30px; color: var(--suave); font-size: 0.85rem; border-top: 1px solid var(--borda) }
 
+/* ---------- botão ver código ---------- */
+.acoes { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 16px }
+.acoes button { margin-top: 0 }
+.btn-codigo { font-family: 'Courier New', monospace; font-size: 0.9rem; color: var(--ciano); text-decoration: none; padding: 10px 18px; border: 1px solid rgba(34, 211, 238, 0.45); border-radius: 999px; transition: background 0.2s, box-shadow 0.2s, transform 0.2s }
+.btn-codigo:hover { background: rgba(34, 211, 238, 0.1); box-shadow: 0 0 18px rgba(34, 211, 238, 0.35); transform: translateY(-2px) }
+
+/* ---------- linha do tempo ---------- */
+.linha-tempo { position: relative; padding-left: 34px; border-left: 2px solid transparent; border-image: linear-gradient(180deg, var(--ciano), var(--roxo)) 1 }
+.marco { position: relative; margin-bottom: 26px }
+.ponto { position: absolute; left: -43px; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--fundo); border: 2px solid var(--ciano); box-shadow: 0 0 14px var(--ciano); animation: pulsar-ponto 2.5s ease-in-out infinite }
+@keyframes pulsar-ponto { 0%, 100% { transform: scale(1) } 50% { transform: scale(1.3) } }
+.quando { font-family: 'Courier New', monospace; font-size: 0.8rem; color: var(--ciano) }
+.marco h3 { margin: 2px 0 4px; font-size: 1.15rem }
+.marco p { color: var(--suave) }
+
 /* ---------- contato ---------- */
 .contato { text-align: center; padding: 40px 24px }
 .contato p { font-size: 1.1rem; margin-bottom: 22px }
