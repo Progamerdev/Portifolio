@@ -39,7 +39,10 @@ export default function SimuladorFinanciamento() {
       <input id="juros" type="number" step="0.01" value={juros} onChange={(e) => setJuros(Number(e.target.value))} />
       <label htmlFor="meses">Prazo (meses)</label>
       <input id="meses" type="number" value={meses} onChange={(e) => setMeses(Number(e.target.value))} />
-      <button onClick={calcular}>Calcular parcela</button>
+      <div className="acoes">
+        <button onClick={calcular}>Calcular parcela</button>
+        <a className="btn-codigo" href="https://github.com/Progamerdev/Portifolio-/blob/main/src/components/SimuladorFinanciamento.tsx" target="_blank" rel="noreferrer">Ver código</a>
+      </div>
       <div className="resultado">
         {erro && <span className="alerta">{erro}</span>}
         {calculo && (
