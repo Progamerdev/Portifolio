@@ -224,7 +224,6 @@ export default function App() {
               </a>
               <div className="contato-links">
                 <a className="btn" href="https://wa.me/5532991358702" target="_blank" rel="noreferrer">WhatsApp</a>
-                <a className="btn" href="tel:+5532991358702">(32) 99135-8702</a>
                 <a className="btn" href="https://www.linkedin.com/in/guiima" target="_blank" rel="noreferrer">LinkedIn</a>
                 <a className="btn" href="https://github.com/progamerdev" target="_blank" rel="noreferrer">GitHub</a>
               </div>
