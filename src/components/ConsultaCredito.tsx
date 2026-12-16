@@ -47,7 +47,10 @@ export default function ConsultaCredito() {
         value={cpf}
         onChange={(e) => setCpf(e.target.value)}
       />
-      <button onClick={consultar}>Consultar</button>
+      <div className="acoes">
+        <button onClick={consultar}>Consultar</button>
+        <a className="btn-codigo" href="https://github.com/Progamerdev/Portifolio-/blob/main/src/components/ConsultaCredito.tsx" target="_blank" rel="noreferrer">Ver código</a>
+      </div>
       <div className="resultado">
         {erro && <span className="alerta">{erro}</span>}
         {resultado && (
