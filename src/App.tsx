@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, ReactNode } from 'react'
 import ConsultaCredito from './components/ConsultaCredito'
 import SimuladorFinanciamento from './components/SimuladorFinanciamento'
 import JurosCompostos from './components/JurosCompostos'
+import Calculadora from './components/Calculadora'
 
 /* Mostra o elemento com animação quando ele entra na tela */
 function Reveal({ children, delay = 0 }: { children: ReactNode; delay?: number }) {
@@ -223,6 +224,7 @@ export default function App() {
           <Reveal delay={100}><ConsultaCredito /></Reveal>
           <Reveal delay={100}><SimuladorFinanciamento /></Reveal>
           <Reveal delay={100}><JurosCompostos /></Reveal>
+          <Reveal delay={100}><Calculadora /></Reveal>
 
           <Reveal delay={100}>
             <div className="card vidro em-breve">
