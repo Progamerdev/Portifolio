@@ -189,6 +189,13 @@ footer { text-align: center; padding: 30px; color: var(--suave); font-size: 0.85
 .card .aprendizado { margin-top: 10px; padding: 10px 14px; font-size: 0.9rem; border-left: 3px solid var(--roxo); background: rgba(139, 92, 246, 0.08); border-radius: 0 10px 10px 0; color: var(--texto) }
 .card .aprendizado b { color: var(--ciano) }
 
+/* ---------- foto ---------- */
+.sobre { display: flex; align-items: center; gap: 28px; flex-wrap: wrap }
+.sobre p { flex: 1; min-width: 240px }
+.foto { width: 170px; height: 170px; object-fit: cover; border-radius: 50%; border: 3px solid var(--ciano); box-shadow: 0 0 28px rgba(34, 211, 238, 0.45), 0 0 60px rgba(139, 92, 246, 0.25); animation: flutuar-foto 6s ease-in-out infinite }
+@keyframes flutuar-foto { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+@media (max-width: 600px) { .sobre { justify-content: center; text-align: center } }
+
 /* ---------- botão ver código ---------- */
 .acoes { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 16px }
 .acoes button { margin-top: 0 }
