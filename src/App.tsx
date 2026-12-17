@@ -151,8 +151,8 @@ export default function App() {
         </p>
         <div className="hero-botoes">
           <a className="btn btn-principal" href="#projetos">Ver projetos</a>
-          <a className="btn" href="https://www.linkedin.com/in/SEU-PERFIL" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a className="btn" href="https://github.com/SEU-USUARIO" target="_blank" rel="noreferrer">GitHub</a>
+          <a className="btn" href="https://www.linkedin.com/in/guiima" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a className="btn" href="https://github.com/Progamerdev" target="_blank" rel="noreferrer">GitHub</a>
         </div>
         <div className="rolar">
           <span>role para baixo</span>
@@ -252,21 +252,20 @@ export default function App() {
           <Reveal delay={120}>
             <div className="card vidro contato">
               <p>Vamos conversar? Me chame por e-mail ou pelas redes.</p>
-              <a className="btn btn-principal" href="mailto:LucaGuimaraePF@gmail.com">
-                LucaGuimaraePF@gmail.com
+              <a className="btn btn-principal" href="mailto:Lucaguimaraepf@gmail.com">
+                Lucaguimaraepf@gmail.com
               </a>
               <div className="contato-links">
                 <a className="btn" href="https://wa.me/5532991358702" target="_blank" rel="noreferrer">WhatsApp</a>
-                <a className="btn" href="tel:+5532991358702">(32) 99135-8702</a>
-                <a className="btn" href="https://www.linkedin.com/in/SEU-PERFIL" target="_blank" rel="noreferrer">LinkedIn</a>
-                <a className="btn" href="https://github.com/SEU-USUARIO" target="_blank" rel="noreferrer">GitHub</a>
+                <a className="btn" href="https://www.linkedin.com/in/guiima" target="_blank" rel="noreferrer">LinkedIn</a>
+                <a className="btn" href="https://github.com/Progamerdev" target="_blank" rel="noreferrer">GitHub</a>
               </div>
             </div>
           </Reveal>
         </section>
       </main>
 
-      <footer>© 2026 Lucas Guimarães. Feito com React e TypeScript.</footer>
+      <footer>© 2026 Lucas Guimarães.</footer>
     </>
   )
 }
