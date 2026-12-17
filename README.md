@@ -6,7 +6,7 @@ Sou o Lucas, programo desde outubro de 2025 e vou começar ADS na Estácio em 20
 
 ## O que tem no site
 
-Quatro projetos pequenos que funcionam de verdade:
+Quatro projetos pequenos que funcionam:
 
 - uma consulta de crédito beta. Os dados são inventados na hora, não consulta ninguém
 - um simulador de financiamento pela tabela Price
@@ -26,4 +26,5 @@ Abre em localhost:5173. Pra gerar o build é npm run build.
 
 ## Contato
 
-LucaGuimaraePF@gmail.com
+Lucaguimaraepf@gmail.com
+
