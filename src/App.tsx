@@ -151,8 +151,8 @@ export default function App() {
         </p>
         <div className="hero-botoes">
           <a className="btn btn-principal" href="#projetos">Ver projetos</a>
-          <a className="btn" href="https://www.linkedin.com/in/guiima" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a className="btn" href="https://github.com/progamerdev" target="_blank" rel="noreferrer">GitHub</a>
+          <a className="btn" href="https://www.linkedin.com/in/SEU-PERFIL" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a className="btn" href="https://github.com/SEU-USUARIO" target="_blank" rel="noreferrer">GitHub</a>
         </div>
         <div className="rolar">
           <span>role para baixo</span>
@@ -166,7 +166,15 @@ export default function App() {
             <h2><span className="num">01</span> Sobre mim</h2>
           </Reveal>
           <Reveal delay={120}>
-            <div className="card vidro">
+            <div className="card vidro sobre">
+              <img
+                className="foto"
+                src="foto.jpg"
+                alt="Foto de Lucas Guimarães"
+                onError={(e) => {
+                  e.currentTarget.style.display = 'none'
+                }}
+              />
               <p>
                 Sou estudante de ADS e gosto de transformar ideias em sistemas que funcionam. Estou
                 construindo projetos práticos na área de consultas de crédito e veicular, e este
@@ -249,8 +257,9 @@ export default function App() {
               </a>
               <div className="contato-links">
                 <a className="btn" href="https://wa.me/5532991358702" target="_blank" rel="noreferrer">WhatsApp</a>
-                <a className="btn" href="https://www.linkedin.com/in/guiima" target="_blank" rel="noreferrer">LinkedIn</a>
-                <a className="btn" href="https://github.com/Progamerdev" target="_blank" rel="noreferrer">GitHub</a>
+                <a className="btn" href="tel:+5532991358702">(32) 99135-8702</a>
+                <a className="btn" href="https://www.linkedin.com/in/SEU-PERFIL" target="_blank" rel="noreferrer">LinkedIn</a>
+                <a className="btn" href="https://github.com/SEU-USUARIO" target="_blank" rel="noreferrer">GitHub</a>
               </div>
             </div>
           </Reveal>
