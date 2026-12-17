@@ -169,7 +169,7 @@ export default function App() {
             <div className="card vidro sobre">
               <img
                 className="foto"
-                src="foto.jpg"
+                src="IMG_0675.jpeg"
                 alt="Foto de Lucas Guimarães"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none'
